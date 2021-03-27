@@ -1,6 +1,8 @@
 Welcome to the PySide6 wiki!
 Example of creating a resource file and accessing with alias
-1. Create A Resource File. You can create an XML file as shown below. Then save it with *.qrc name (test.qrc for example)
+
+1. Create A Resource File. You can create an XML file as shown below. Then save it with *.qrc name (test.qrc for example).
+
    <!DOCTYPE RCC><RCC version="1.0">
    <qresource prefix="/myResources">
    <file alias="Sunrise.png">images/state_sunrise.png</file>
